@@ -13,13 +13,18 @@
   * In Class Exercise: Learning Unix - Clean the Fridge
 * Intro to < HTML > - txt + image
 
-
 ##### Assignment for Tuesday:
-3. Reading: John Berger -  Ways of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Take screenshots of moments that jump out at you. Be prepared to talk about the text in class and to prepare a web page response next week. There is also a book version you can read [here](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-13.8.pdf). 
-  * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
-  * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
-  * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
-  * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
+* Readings:  
+  * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
+  * [Long Live the Web](http://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berners Lee, 2010 
+* Write 1-3 paragraphs reflecting on the readings + use as content for your first HTML homework page. 
+* Author a webpage to contain your written response. Your page must contain the following HTML Elements with closing tags ( do not copy the below - it is NOT proper syntax!!!):
+  * < html >
+  * < head >
+   * < title >
+  * < body >
+   * < main >
+      * < img src = " ... " >
 
 
 
