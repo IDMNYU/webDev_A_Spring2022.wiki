@@ -1,1 +1,19 @@
-Welcome to the webDev_A_Spring2022 wiki!
+💾 webDev Section A - Class participants:
+* Vidur
+* Ryan
+* Justine
+* Semi
+* Ivy
+* Christina
+* Kim
+* Marisol
+* Vinny
+* Rosalyn
+* Jun
+* Kimberly
+* Milo
+* Janasia
+* Tiya
+* Amanda 
+* Annie
+* Pinhan
