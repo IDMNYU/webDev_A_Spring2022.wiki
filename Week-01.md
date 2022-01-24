@@ -9,8 +9,6 @@
 
 
 #### Class 02 - Thursday January 27th
-* Revi
-* Discuss Ways of Seeing 
 * Intro to [Unix + the Command Line ]
   * In Class Exercise: Learning Unix - Clean the Fridge
 * Intro to < HTML > - txt + image
