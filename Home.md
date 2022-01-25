@@ -1,4 +1,5 @@
 💾 webDev Section A - Class participants:
+* Rebecca - 💿
 * Vidur
 * Ryan
 * Justine
