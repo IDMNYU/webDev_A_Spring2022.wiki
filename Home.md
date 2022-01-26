@@ -2,7 +2,7 @@
 ##### [full emoji list via the unicode consortium](https://unicode.org/emoji/charts/full-emoji-list.html)
 * Rebecca - 💿
 * Vidur
-* Ryan
+* Ryan - 🐬
 * Justine - 🧝‍♀️
 * Semi
 * Ivy
