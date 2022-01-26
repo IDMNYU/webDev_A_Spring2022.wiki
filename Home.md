@@ -12,7 +12,7 @@
 * Vinny
 * Justin
 * Rosalyn
-* Jun
+* Jun - 🙃
 * Kimberly
 * Milo - I couldn't find the emojis so  (◔ ⌣ ◔)
 * Janasia - 🦸‍♂️
