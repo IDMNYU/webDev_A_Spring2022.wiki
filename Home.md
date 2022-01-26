@@ -13,7 +13,7 @@
 * Jun
 * Kimberly
 * Milo - I couldn't find the emojis so  (◔ ⌣ ◔)
-* Janasia
+* Janasia - 🦸‍♂️
 * Tiya
 * Amanda 
 * Annie
