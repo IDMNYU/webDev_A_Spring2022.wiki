@@ -3,7 +3,7 @@
 * Rebecca - 💿
 * Vidur
 * Ryan
-* Justine
+* Justine - 🧝‍♀️
 * Semi
 * Ivy
 * Christina
