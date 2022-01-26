@@ -10,6 +10,7 @@
 * Kim - 💫
 * Marisol
 * Vinny
+* Justin
 * Rosalyn
 * Jun
 * Kimberly
