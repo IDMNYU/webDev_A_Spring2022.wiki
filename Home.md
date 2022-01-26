@@ -12,7 +12,7 @@
 * Rosalyn
 * Jun
 * Kimberly
-* Milo
+* Milo - I couldn't find the emojis so  (◔ ⌣ ◔)
 * Janasia
 * Tiya
 * Amanda 
