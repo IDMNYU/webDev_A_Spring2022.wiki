@@ -6,7 +6,7 @@
 * Semi
 * Ivy
 * Christina
-* Kim
+* Kim - 💫
 * Marisol
 * Vinny
 * Rosalyn
