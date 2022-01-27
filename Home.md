@@ -14,7 +14,7 @@
 * Rosalyn
 * Jun - 🙃
 * Kimberly - 🐊
-* Milo - I couldn't find the emojis so  (◔ ⌣ ◔)
+* Milo - 🤭
 * Janasia - 🦸‍♂️
 * Tiya
 * Mandy - 🌸 
