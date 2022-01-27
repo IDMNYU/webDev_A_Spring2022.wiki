@@ -4,7 +4,7 @@
 * Vidur
 * Ryan - 🐬
 * Justine - 🧝‍♀️
-* Semi
+* Semi - 🤓
 * Ivy
 * Christina
 * Kim - 💫
