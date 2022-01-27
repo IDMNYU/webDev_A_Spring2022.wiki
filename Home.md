@@ -8,7 +8,7 @@
 * Ivy
 * Christina
 * Kim - 💫
-* Marisol
+* Marisol - ☀️
 * Vinny
 * Justin
 * Rosalyn
