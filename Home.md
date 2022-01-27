@@ -20,3 +20,4 @@
 * Mandy - 🌸 
 * Annie
 * Pinhan
+* Gian - 🥷
