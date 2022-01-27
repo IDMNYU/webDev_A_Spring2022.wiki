@@ -11,7 +11,7 @@
 * Marisol - ☀️
 * Vinny
 * Justin
-* Rosalyn
+* Rosalyn - 😶
 * Jun - 🙃
 * Kimberly - 🐊
 * Milo - 🤭
