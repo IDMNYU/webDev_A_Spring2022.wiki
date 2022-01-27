@@ -5,7 +5,7 @@
 * Ryan - 🐬
 * Justine - 🧝‍♀️
 * Semi - 🤓
-* Ivy
+* Ivy - 😛
 * Christina
 * Kim - 💫
 * Marisol - ☀️
