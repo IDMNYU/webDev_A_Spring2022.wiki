@@ -10,7 +10,7 @@
 * Kim - 💫
 * Marisol - ☀️
 * Vinny - 🦧
-* Justin
+* Justin - 🐐
 * Rosalyn - 😶
 * Jun - 🙃
 * Kimberly - 🐊
