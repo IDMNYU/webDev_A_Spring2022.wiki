@@ -6,7 +6,7 @@
 * Justine - 🧝‍♀️
 * Semi - 🤓
 * Ivy - 😛
-* Christina
+* Christina -💗
 * Kim - 💫
 * Marisol - ☀️
 * Vinny - 🦧
