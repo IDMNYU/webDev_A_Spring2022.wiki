@@ -17,6 +17,6 @@
 * Milo - I couldn't find the emojis so  (◔ ⌣ ◔)
 * Janasia - 🦸‍♂️
 * Tiya
-* Amanda 
+* Mandy - 🌸 
 * Annie
 * Pinhan
