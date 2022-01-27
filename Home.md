@@ -13,7 +13,7 @@
 * Justin
 * Rosalyn
 * Jun - 🙃
-* Kimberly
+* Kimberly - 🐊
 * Milo - I couldn't find the emojis so  (◔ ⌣ ◔)
 * Janasia - 🦸‍♂️
 * Tiya
