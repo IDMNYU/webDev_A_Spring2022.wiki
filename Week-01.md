@@ -28,7 +28,7 @@
 ##### Student work:
 * rebecca - [link to code](https://twitter.com/rebeccaleopold/status/1301640249488093190/photo/1) + [link to image](https://twitter.com/rebeccaleopold/status/1301640249488093190/photo/2)
 
-* vinny - [link to code](https://imgur.com/a/tnLlklZ) + [link to image](https://imgur.com/a/tnLlklZ)
+* vinny - [link to code](https://imgur.com/a/tnLlklZ) + [link to image](https://imgur.com/a/yi9Bsdm)
 
 
 
