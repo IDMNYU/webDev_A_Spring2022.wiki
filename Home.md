@@ -16,7 +16,5 @@
 * Kimberly - 🐊
 * Milo - 🤭
 * Janasia - 🦸‍♂️
-* Tiya
 * Mandy - 🌸 
 * Annie
-* Pinhan
