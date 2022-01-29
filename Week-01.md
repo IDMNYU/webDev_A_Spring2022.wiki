@@ -32,5 +32,6 @@
 
 * ivy - [link to code](https://iml3676.blogspot.com/2022/01/assignment-1-code.html) + [link to image](https://iml3676.blogspot.com/2022/01/assignment-one-images.html)
 
+* milo - [link to code](https://imgur.com/a/NfUn3gF) + [link to image](https://imgur.com/a/NfUn3gF)
 
 
