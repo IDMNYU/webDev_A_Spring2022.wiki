@@ -36,5 +36,6 @@
 
 * ryan - [link to code](https://drive.google.com/file/d/1pYyl6pfb3E99mNTuEizlBiu-KCHuJbLj/view?usp=sharing) + [link to image](https://drive.google.com/file/d/1XswKiSfIrmnN2NHu5QWdppSZSoTih-yt/view?usp=sharing)
 
+* Janasia - [link to code](https://drive.google.com/file/d/1vBZcwdg79CwUA1wOvScX56wYBA4JrPcX/view?usp=sharing) + [link to image](https://drive.google.com/file/d/1vBZcwdg79CwUA1wOvScX56wYBA4JrPcX/view?usp=sharing)
 
 
