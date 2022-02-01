@@ -46,4 +46,4 @@
 
 * Jun - [link to code](https://drive.google.com/file/d/1Cc5-OJuD0i3BTVGT3nErUjnmF368ali6/view?usp=sharing) + [link to image](https://drive.google.com/file/d/1ySpVUDbR9YsDT1AAQoJUN2KPYFL48XzS/view?usp=sharing)
 
-*Christina - [link to code and image](https://drive.google.com/drive/folders/1xghxbjp4WEHHy4Oc5uIde4TxtnKT3nq-)
+* Christina - [link to code and image](https://drive.google.com/drive/folders/1xghxbjp4WEHHy4Oc5uIde4TxtnKT3nq-)
