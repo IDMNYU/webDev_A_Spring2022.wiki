@@ -50,4 +50,4 @@
 
 * Marisol - [link to code and image](https://drive.google.com/drive/folders/1i-9SVOrgeRpKb77IJtydiQ9CnHH2rgi-?usp=sharing)
 
-* Annie - [link to code](https://drive.google.com/file/d/1NLAYlC8Eqt6jPlKopZ7CBpo9T_HvzSk_/view?usp=sharing) + [link to image] (https://drive.google.com/file/d/1DoJRGQlwvW-LGYzFCD-QtHAarf5G_RJe/view?usp=sharing)
+* Annie - [link to code](https://drive.google.com/file/d/1NLAYlC8Eqt6jPlKopZ7CBpo9T_HvzSk_/view?usp=sharing) + [link to image(https://drive.google.com/file/d/1DoJRGQlwvW-LGYzFCD-QtHAarf5G_RJe/view?usp=sharing)
