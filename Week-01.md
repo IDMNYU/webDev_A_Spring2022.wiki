@@ -55,3 +55,5 @@
 * justine - [link to code](https://imgur.com/a/IPCavDy) + [link to image](https://imgur.com/a/eFhB8Ly)
 
 * Rosalyn - [link to code](https://drive.google.com/file/d/1AVPXitQY-uxacWISuMIG3K_zW19v1fwo/view?usp=sharing) + [link to image](https://drive.google.com/drive/folders/1hIPT2KM0Vrku4No6IfkZt7q5QzfoCA9b?usp=sharing)
+
+* Semi - [link to code](https://drive.google.com/drive/u/1/folders/1SOfgMTfrEUnPjTNqcO0PFoOd8R0_TOKQ) + [link to image](https://drive.google.com/drive/u/1/folders/17ALelvI3lHLOdjgM0fw0Ts9QP2881HbI)
