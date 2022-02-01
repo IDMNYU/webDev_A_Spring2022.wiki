@@ -48,4 +48,4 @@
 
 * Christina - [link to code and image](https://drive.google.com/drive/folders/1xghxbjp4WEHHy4Oc5uIde4TxtnKT3nq-)
 
-*Marisol - [link to code and image](https://drive.google.com/drive/folders/1i-9SVOrgeRpKb77IJtydiQ9CnHH2rgi-?usp=sharing)
+* Marisol - [link to code and image](https://drive.google.com/drive/folders/1i-9SVOrgeRpKb77IJtydiQ9CnHH2rgi-?usp=sharing)
