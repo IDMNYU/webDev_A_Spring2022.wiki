@@ -57,3 +57,5 @@
 * Rosalyn - [link to code](https://drive.google.com/file/d/1AVPXitQY-uxacWISuMIG3K_zW19v1fwo/view?usp=sharing) + [link to image](https://drive.google.com/drive/folders/1hIPT2KM0Vrku4No6IfkZt7q5QzfoCA9b?usp=sharing)
 
 * Semi - [link to code](https://drive.google.com/drive/folders/1SOfgMTfrEUnPjTNqcO0PFoOd8R0_TOKQ?usp=sharing) + [link to image](https://drive.google.com/drive/folders/17ALelvI3lHLOdjgM0fw0Ts9QP2881HbI?usp=sharing)
+
+* Mandy - [link to code](https://drive.google.com/drive/folders/1gNliJMfr_BNOV6rootvfM1VMCpp9TdMQ?usp=sharing) + [link to image](https://drive.google.com/drive/folders/1cSGhyU3lLrxVLyQMkOOTdQaID-dD_qhL?usp=sharing)
