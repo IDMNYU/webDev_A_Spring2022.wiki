@@ -13,7 +13,7 @@
 * Justin - 🐐
 * Rosalyn - 😶
 * Jun - 🙃
-* Kimberly - 🐊
+* Kimberly - 🐊 [Epic Website Repo](http://KimberlySinchi.github.io)
 * Milo - 🤭
 * Janasia - 🦸‍♂️
 * Mandy - 🌸 
