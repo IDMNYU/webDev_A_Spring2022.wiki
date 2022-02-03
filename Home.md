@@ -7,7 +7,7 @@
 * Semi - 🤓
 * Ivy - 😛
 * Christina -💗
-* Kim - 💫
+* Kim - 💫 [website](https://kimknguyen.github.io)
 * Marisol - ☀️
 * Vinny - 🦧
 * Justin - 🐐 [pretty cool site](http://jriv01.github.io)
