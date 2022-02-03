@@ -3,7 +3,7 @@
 * Rebecca - 💿  [my Great repo / web site](http://rebleo.github.io)
 * Vidur
 * Ryan - 🐬 [the best site to ever exist](http://rtd7506.github.io)
-* Justine - 🧝‍♀️
+* Justine - 🧝‍♀️ [website !](https://justineha.github.io)
 * Semi - 🤓
 * Ivy - 😛
 * Christina -💗
