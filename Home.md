@@ -15,6 +15,6 @@
 * Jun - 🙃 [Repo](https://js12378.github.io)
 * Kimberly - 🐊 [Epic website repo](http://KimberlySinchi.github.io)
 * Milo - 🤭
-* Janasia - 🦸‍♂️
+* Janasia - 🦸‍♂️ [Repo](https://janasiasg.github.io/)
 * Mandy - 🌸 
 * Annie - 🗿 [awesome website repo](https://anniewww.github.io/)
