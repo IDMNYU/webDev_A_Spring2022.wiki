@@ -10,7 +10,7 @@
 * Kim - 💫
 * Marisol - ☀️
 * Vinny - 🦧
-* Justin - 🐐
+* Justin - 🐐 [pretty cool site](http://jriv01.github.io)
 * Rosalyn - 😶
 * Jun - 🙃 [Repo](https://js12378.github.io)
 * Kimberly - 🐊 [Epic website repo](http://KimberlySinchi.github.io)
