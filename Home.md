@@ -12,7 +12,7 @@
 * Vinny - 🦧
 * Justin - 🐐
 * Rosalyn - 😶
-* Jun - 🙃
+* Jun - 🙃 [Repo](https://js12378.github.io)
 * Kimberly - 🐊 [Epic website repo](http://KimberlySinchi.github.io)
 * Milo - 🤭
 * Janasia - 🦸‍♂️
