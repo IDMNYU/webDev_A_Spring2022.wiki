@@ -5,7 +5,7 @@
 * Ryan - 🐬 [the best site to ever exist](http://rtd7506.github.io)
 * Justine - 🧝‍♀️ [website !](https://justineha.github.io)
 * Semi - 🤓
-* Ivy - 😛
+* Ivy - 😛 [website :)](https://vli417.github.io/)
 * Christina -💗
 * Kim - 💫 [website](https://kimknguyen.github.io)
 * Marisol - ☀️
