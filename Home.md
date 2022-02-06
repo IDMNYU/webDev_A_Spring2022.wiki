@@ -4,7 +4,7 @@
 * Vidur - 🐐 [my website!](http://vidurbahl2301.github.io)
 * Ryan - 🐬 [the best site to ever exist](http://rtd7506.github.io)
 * Justine - 🧝‍♀️ [website !](https://justineha.github.io)
-* Semi - 🤓
+* Semi - 🤓 [website](https://semsemihere.github.io/)
 * Ivy - 😛 [website :)](https://vli417.github.io/)
 * Christina -💗
 * Kim - 💫 [website](https://kimknguyen.github.io)
