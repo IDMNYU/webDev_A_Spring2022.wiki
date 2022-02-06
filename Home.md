@@ -14,7 +14,7 @@
 * Rosalyn - 😶
 * Jun - 🙃 [Repo](https://js12378.github.io)
 * Kimberly - 🐊 [Epic website repo](http://KimberlySinchi.github.io)
-* Milo - 🤭
+* Milo - 🤭 [website](https://earth2milo.github.io/)
 * Janasia - 🦸‍♂️ [Repo](https://janasiasg.github.io/)
 * Mandy - 🌸 
 * Annie - 🗿 [awesome website repo](https://anniewww.github.io/)
