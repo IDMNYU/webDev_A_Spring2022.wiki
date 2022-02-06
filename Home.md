@@ -8,7 +8,7 @@
 * Ivy - 😛 [website :)](https://vli417.github.io/)
 * Christina -💗
 * Kim - 💫 [website](https://kimknguyen.github.io)
-* Marisol - ☀️
+* Marisol - ☀️[website](https://marisolpark.github.io)
 * Vinny - 🐒
 * Justin - 🐐 [pretty cool site](http://jriv01.github.io)
 * Rosalyn - 😶
