@@ -9,7 +9,7 @@
 * Christina -💗
 * Kim - 💫 [website](https://kimknguyen.github.io)
 * Marisol - ☀️[website](https://marisolpark.github.io)
-* Vinny - 🐒 [website](https://github.com/vinnypirolli/vinnypirolli.github.io)
+* Vinny - 🐒 [website](https://vinnypirolli.github.io)
 * Justin - 🐐 [pretty cool site](http://jriv01.github.io)
 * Rosalyn - 😶
 * Jun - 🙃 [Repo](https://js12378.github.io)
