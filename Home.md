@@ -11,7 +11,7 @@
 * Marisol - ☀️[website](https://marisolpark.github.io)
 * Vinny - 🐒 [website](https://vinnypirolli.github.io)
 * Justin - 🐐 [pretty cool site](http://jriv01.github.io)
-* Rosalyn - 😶
+* Rosalyn - 😶 [website](https://RosalynShen.github.io)
 * Jun - 🙃 [Repo](https://js12378.github.io)
 * Kimberly - 🐊 [Epic website repo](http://KimberlySinchi.github.io)
 * Milo - 🤭 [website](https://earth2milo.github.io/)
