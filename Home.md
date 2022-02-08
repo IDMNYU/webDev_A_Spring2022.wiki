@@ -16,6 +16,6 @@
 * Kimberly - 🐊 [Epic website repo](http://KimberlySinchi.github.io)
 * Milo - 🤭 [website](https://earth2milo.github.io/)
 * Janasia - 🦸‍♂️ [Repo](https://janasiasg.github.io/)
-* Mandy - 🌸 
+* Mandy - 🌸 [website](https://amandawilliams11.github.io/mandy.html)
 * Annie - 🗿 [awesome website repo](https://anniewww.github.io/)
 * Dominique - 😆 [way past cool website](https://the-true-blue.github.io/)
