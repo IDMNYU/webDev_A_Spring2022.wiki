@@ -18,4 +18,4 @@
 * Janasia - 🦸‍♂️ [Repo](https://janasiasg.github.io/)
 * Mandy - 🌸 
 * Annie - 🗿 [awesome website repo](https://anniewww.github.io/)
-* Dominique - 😆 [way past cool website] (https://the-true-blue.github.io/)
+* Dominique - 😆 [way past cool website](https://the-true-blue.github.io/)
