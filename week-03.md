@@ -1,6 +1,6 @@
 ##### Class 05 - Tuesday February 8
 * Quick look at class sites
-* Review material so far
+* Review git, github + github pages
 * Prototyping with a local HTTP Server
   * [python](https://docs.python.org/2/library/simplehttpserver.html) - mac
   * [node.js](https://nodejs.org/en/) - wndws (or mac) - and then install the server function: [https://www.npmjs.com/package/http-server](https://www.npmjs.com/package/http-server)
