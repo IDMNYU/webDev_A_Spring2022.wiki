@@ -19,3 +19,4 @@
 * Mandy - 🌸 [website](https://amandawilliams11.github.io/mandy.html)
 * Annie - 🗿 [awesome website repo](https://anniewww.github.io/)
 * Dominique - 😆 [way past cool website](https://the-true-blue.github.io/)
+* Jamie - 😌 [website](https://jl10135.github.io)
