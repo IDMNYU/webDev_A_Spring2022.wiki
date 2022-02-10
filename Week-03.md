@@ -15,6 +15,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 
 #### Ways of Seeing Response Sites:
 * [Jun Shim](https://js12378.github.io/Week%203.html)
+* [Rosalyn](https://rosalynshen.github.io/week3/)
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
 * HTML Box Model
