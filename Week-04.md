@@ -1,4 +1,11 @@
 #### Class 06 - Tuesday February 15
+* Discuss Ways of Seeing responses
+* HTML Box Model
+* Intro to CSS
+
+###### Assignment for Tuesday
+Using an external style sheet - start styling your class site
+  * each "root" page should include the following CSS properties... TBD
 
 
 ##### Assignment for Thursday:
