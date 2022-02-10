@@ -59,3 +59,5 @@
 * Semi - [link to code](https://drive.google.com/drive/folders/1SOfgMTfrEUnPjTNqcO0PFoOd8R0_TOKQ?usp=sharing) + [link to image](https://drive.google.com/drive/folders/17ALelvI3lHLOdjgM0fw0Ts9QP2881HbI?usp=sharing)
 
 * Mandy - [link to code](https://drive.google.com/drive/folders/1gNliJMfr_BNOV6rootvfM1VMCpp9TdMQ?usp=sharing) + [link to image](https://drive.google.com/drive/folders/1cSGhyU3lLrxVLyQMkOOTdQaID-dD_qhL?usp=sharing)
+
+* jamie - [link to code & image](https://drive.google.com/drive/folders/1XrreiXKMTnnvM6xBtBn-alIs1tlSqn2i?usp=sharing)
