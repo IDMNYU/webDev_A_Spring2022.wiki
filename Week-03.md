@@ -18,6 +18,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Rosalyn](https://rosalynshen.github.io/week3/)
 * [Kim](https://kimknguyen.github.io./Week2reflection.html)
 * [Ryan](https://rtd7506.github.io/w2/w2.html)
+* [Kimberly](https://kimberlysinchi.github.io/NYU_IDM_Web_Development/Week_3/index.html)
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
 * HTML Box Model
