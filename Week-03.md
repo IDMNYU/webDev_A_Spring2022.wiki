@@ -26,10 +26,3 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Justin](https://jriv01.github.io/week03/week03.html)
 * [Annie](https://anniewww.github.io/week1.html)
 ##### Class 06 - Thursday February 10
-* Discuss Ways of Seeing responses
-* HTML Box Model
-* Intro to CSS
-
-###### Assignment for Tuesday
-Using an external style sheet - start styling your class site
-  * each "root" page should include the following CSS properties... TBD
