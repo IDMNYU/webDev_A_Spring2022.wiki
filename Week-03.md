@@ -20,6 +20,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Ryan](https://rtd7506.github.io/w2/w2.html)
 * [Kimberly](https://kimberlysinchi.github.io/NYU_IDM_Web_Development/Week_3/index.html)
 * [Janasia Sullivan Gray](https://janasiasg.github.io/Janasia's%20Creative%20Response%20to%20_Ways%20of%20Seeing_.html)
+# [Semi](https://semsemihere.github.io./hw2/hw2_home.html)
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
 * HTML Box Model
