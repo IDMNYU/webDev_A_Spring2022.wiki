@@ -23,6 +23,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Semi](https://semsemihere.github.io./hw2/hw2_home.html)
 * [Justine](https://justineha.github.io/readingresponse2.html)
 * [Ivy](https://vli417.github.io/read3.html)
+* [Justin](https://jriv01.github.io/week03/week03.html)
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
 * HTML Box Model
