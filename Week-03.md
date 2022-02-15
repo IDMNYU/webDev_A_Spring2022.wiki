@@ -29,5 +29,6 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Mandy](https://amandawilliams11.github.io/NWS-week02/index.html)
 * [Milo](https://earth2milo.github.io/seeing.html)
 * [Jamie](https://jl10135.github.io/ways_of_seeing.html)
+* [Marisol](https://marisolpark.github.io/responses.html)
 
 ##### Class 06 - Thursday February 10
