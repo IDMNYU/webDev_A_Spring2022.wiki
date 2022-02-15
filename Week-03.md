@@ -25,4 +25,5 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Ivy](https://vli417.github.io/read3.html)
 * [Justin](https://jriv01.github.io/week03/week03.html)
 * [Annie](https://anniewww.github.io/week1.html)
+* [Vinny](https://vinnypirolli.github.io/johnberger.html)
 ##### Class 06 - Thursday February 10
