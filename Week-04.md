@@ -23,3 +23,4 @@ Using an external style sheet - start styling your class site
 * Janasia + Semi
 * Justin + Kimberly
 * Vinny + Marisol
+* Dominique + Rosalyn
