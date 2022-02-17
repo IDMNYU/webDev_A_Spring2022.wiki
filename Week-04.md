@@ -22,4 +22,4 @@ Using an external style sheet - start styling your class site
 ###### Class portraits:
 * Janasia + Semi
 * Justin + Kimberly
-* 
+* Vinny + Marisol
