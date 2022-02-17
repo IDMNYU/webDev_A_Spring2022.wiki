@@ -13,7 +13,7 @@
 * Justin - 🐐 [pretty cool site](http://jriv01.github.io)
 * Rosalyn - 😶 [website](https://RosalynShen.github.io)
 * Jun - 🙃 [Repo](https://js12378.github.io)
-* Kimberly - 🐊 [Epic website repo](http://KimberlySinchi.github.io)
+* Kimberly - 🐊 [Epic website repo](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/index.html)
 * Milo - 🤭 [website](https://earth2milo.github.io/)
 * Janasia - 🦸‍♂️ [Repo](https://janasiasg.github.io/)
 * Mandy - 🌸 [website](https://amandawilliams11.github.io/mandy.html)
