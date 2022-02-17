@@ -5,7 +5,6 @@
 
 ###### Assignment for Tuesday
 Using an external style sheet - start styling your class site
-  * each "root" page should include the following CSS properties... TBD
 
 
 #### Class 07 - Thursday February 17
