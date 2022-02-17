@@ -25,3 +25,4 @@ Using an external style sheet - start styling your class site
 * Vinny + Marisol
 * Dominique + Rosalyn
 * Mandy + Kim 
+* Ryan + Jun
