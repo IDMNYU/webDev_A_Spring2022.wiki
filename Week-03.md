@@ -30,5 +30,6 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Milo](https://earth2milo.github.io/seeing.html)
 * [Jamie](https://jl10135.github.io/ways_of_seeing.html)
 * [Marisol](https://marisolpark.github.io/responses.html)
+* [Dominique] (https://the-true-blue.github.io/Week2.html)
 
 ##### Class 06 - Thursday February 10
