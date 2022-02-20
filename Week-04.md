@@ -22,7 +22,7 @@ Using an external style sheet - start styling your class site
 ###### Class portraits:
 * Janasia + Semi
 * Justin + Kimberly
-* Vinny + Marisol
+* [Vinny](https://marisolpark.github.io/portrait.html) + Marisol
 * Dominique + Rosalyn
 * Mandy + Kim 
 * [Ryan](https://js12378.github.io/Week4.html) + Jun
