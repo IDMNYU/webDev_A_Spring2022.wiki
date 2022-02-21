@@ -21,7 +21,7 @@ Using an external style sheet - start styling your class site
 
 ###### Class portraits:
 * Janasia + Semi
-* Justin + Kimberly
+* Justin + [Kimberly](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-4/index.html)
 * [Vinny](https://marisolpark.github.io/portrait.html) + Marisol
 * Dominique + Rosalyn
 * [Mandy](https://kimknguyen.github.io./Week4portrait.html) + Kim 
