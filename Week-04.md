@@ -25,4 +25,4 @@ Using an external style sheet - start styling your class site
 * [Vinny](https://marisolpark.github.io/portrait.html) + Marisol
 * Dominique + Rosalyn
 * [Mandy](https://kimknguyen.github.io./Week4portrait.html) + Kim 
-* [Ryan](https://js12378.github.io/Week4.html) + Jun
+* [Ryan](https://js12378.github.io/Week4.html) + [Jun](https://rtd7506.github.io/w4/w4.html)
