@@ -20,7 +20,7 @@ Using an external style sheet - start styling your class site
 
 
 ###### Class portraits:
-* Janasia + Semi
+* [Janasia](https://janasiasg.github.io/semi's%20portrait.html) + Semi
 * [Justin](https://jriv01.github.io/week04/index.html) + [Kimberly](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-4/index.html)
 * [Vinny](https://marisolpark.github.io/portrait.html) + Marisol
 * [Dominique](https://rosalynshen.github.io/week4/) + Rosalyn
