@@ -61,3 +61,7 @@
 * Mandy - [link to code](https://drive.google.com/drive/folders/1gNliJMfr_BNOV6rootvfM1VMCpp9TdMQ?usp=sharing) + [link to image](https://drive.google.com/drive/folders/1cSGhyU3lLrxVLyQMkOOTdQaID-dD_qhL?usp=sharing)
 
 * jamie - [link to code & image](https://drive.google.com/drive/folders/1XrreiXKMTnnvM6xBtBn-alIs1tlSqn2i?usp=sharing)
+
+* Dominique [link to code](https://drive.google.com/drive/folders/14FC2epFfBx2dBDMC1DqAblN1_38cZsC4?usp=sharing) + [link to image](https://drive.google.com/drive/folders/1GdUwXm_LX5iKSKW7BTvybs0F66hko5vB?usp=sharing)
+![image](https://user-images.githubusercontent.com/98621235/155401236-c7a822cc-f76a-44a3-8c40-8e255b90d2c4.png)
+
