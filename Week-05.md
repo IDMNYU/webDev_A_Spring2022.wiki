@@ -22,6 +22,15 @@ Spend time with the work together and talk about the experience of looking at it
 ***
 
 ##### Net.Art Pair Programming Presentation Project pairs - 
-
-
+* Vidur + Justine
+* Semi + Christina
+* Ivy + Vinny
+* Christina + Janasia
+* Marisol + Harry
+* Justin + Kimberly
+* Alwn + Milo
+* Rosalyn + Dominique
+* Jun + Ryan
+* Kim + Mandy
+* Jamie + Annie
 
