@@ -10,5 +10,11 @@
   * https://cssgridgarden.com/
 
 #### Class 09 - Thursday February 24
-*
+* responsive web 
+  * flex + grid display
+* [Intro to:  💾   Pair programming presentation net.art project](https://github.com/IDMNYU/webDev_D_Spring2022/blob/main/week05/net_art.md)
+
 ##### Assignment for Tuesday:
+
+
+
