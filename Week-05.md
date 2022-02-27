@@ -27,7 +27,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Ivy + Vinny
 * Christina + Janasia
 * Marisol + Harry (harry is Milo)
-* Justin + Kimberly
+* Justin + Kimberly (The Game The Game)[https://anthology.rhizome.org/the-game-the-game]
 * Alwn + Milo
 * Rosalyn + Dominique
 * Jun + Ryan
