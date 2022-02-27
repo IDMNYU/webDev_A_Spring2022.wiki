@@ -26,7 +26,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Semi + Christina
 * Ivy + Vinny
 * Christina + Janasia
-* Marisol + Harry
+* Marisol + Harry (harry is Milo)
 * Justin + Kimberly
 * Alwn + Milo
 * Rosalyn + Dominique
