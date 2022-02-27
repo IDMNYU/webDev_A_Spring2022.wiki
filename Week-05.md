@@ -22,7 +22,7 @@ Spend time with the work together and talk about the experience of looking at it
 ***
 
 ##### Net.Art Pair Programming Presentation Project pairs - 
-* Vidur + Justine
+* Vidur + Justine - Mimi Ọnụọha exhibition, [Everything That Didn't Fit](https://bitforms.art/exhibition/mimi-onuoha-everything-that-didnt-fit/)
 * Semi + Christina
 * Ivy + Vinny
 * Christina + Janasia
