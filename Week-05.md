@@ -22,7 +22,7 @@ Spend time with the work together and talk about the experience of looking at it
 ***
 
 ##### Net.Art Pair Programming Presentation Project pairs - 
-* Vidur + Justine - Mimi Ọnụọha 
+* Vidur + Justine [The File Room](https://anthology.rhizome.org/the-file-room) 
 * Semi + Christina
 * Ivy + Vinny
 * Christina + Janasia
