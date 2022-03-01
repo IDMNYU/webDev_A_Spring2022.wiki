@@ -6,7 +6,6 @@
 * Justine - 🧝‍♀️ [website !](https://justineha.github.io)
 * Semi - 🤓 [website](https://semsemihere.github.io/)
 * Ivy - 😛 [website :)](https://vli417.github.io/)
-* Christina -💗
 * Kim - 💫 [website](https://kimknguyen.github.io)
 * Marisol - ☀️[website](https://marisolpark.github.io)
 * Vinny - 🐒 [website](https://vinnypirolli.github.io)
