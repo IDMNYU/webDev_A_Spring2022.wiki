@@ -29,7 +29,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Marisol + Harry (harry is Milo) [Mobile Image](https://anthology.rhizome.org/mobile-image)
 * Justin + Kimberly [The Game The Game](https://anthology.rhizome.org/the-game-the-game)
 * Alwn + Milo
-* Rosalyn + Dominique
+* Rosalyn + Dominique [StarryNight](https://anthology.rhizome.org/starrynight)
 * Jun + Ryan
 * Kim + Mandy [Mouchette](https://anthology.rhizome.org/mouchette)
 * Jamie + Annie
