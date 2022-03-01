@@ -32,5 +32,5 @@ Spend time with the work together and talk about the experience of looking at it
 * Rosalyn + Dominique [StarryNight](https://anthology.rhizome.org/starrynight)
 * Jun + Ryan [9 Eyes](https://anthology.rhizome.org/9-eyes)
 * Kim + Mandy [Mouchette](https://anthology.rhizome.org/mouchette)
-* Jamie + Annie
+* Jamie + Annie [Image Atlas](https://anthology.rhizome.org/image-atlas)
 
