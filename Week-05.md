@@ -30,7 +30,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Justin + Kimberly [The Game The Game](https://anthology.rhizome.org/the-game-the-game)
 * Alwn + Milo
 * Rosalyn + Dominique [StarryNight](https://anthology.rhizome.org/starrynight)
-* Jun + Ryan
+* Jun + Ryan [9 Eyes](https://anthology.rhizome.org/9-eyes)
 * Kim + Mandy [Mouchette](https://anthology.rhizome.org/mouchette)
 * Jamie + Annie
 
