@@ -23,9 +23,8 @@ Spend time with the work together and talk about the experience of looking at it
 
 ##### Net.Art Pair Programming Presentation Project pairs - 
 * Vidur + Justine [The File Room](https://anthology.rhizome.org/the-file-room) 
-* Semi + Christina
 * Ivy + Vinny [VVEBCAM](https://anthology.rhizome.org/vvebcam)
-* Christina + Janasia [The Revolving Internet](https://anthology.rhizome.org/the-revolving-internet)
+* Semi + Janasia [The Revolving Internet](https://anthology.rhizome.org/the-revolving-internet)
 * Marisol + Harry (harry is Milo) [Mobile Image](https://anthology.rhizome.org/mobile-image)
 * Justin + Kimberly [The Game The Game](https://anthology.rhizome.org/the-game-the-game)
 * Alwn + Milo
