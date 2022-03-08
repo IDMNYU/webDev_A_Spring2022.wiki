@@ -2,7 +2,7 @@
 Pair programming net.art presentations
 * Ivy and Vinny's NetArt Project - [website :)](https://vli417.github.io/netartproject/)
 * Mandy and Kim's NetArt Project - [site !](https://amandawilliams11.github.io/NetArt-week05/index.html)
-* Milo and Marisol's NetArt Project - [Website] (https://marisolpark.github.io/mobiIeimage/index.html)
+* Milo and Marisol's NetArt Project - [Website](https://marisolpark.github.io/mobiIeimage/index.html)
 * Justin and Kimberly's NetArt Project -[game :O](https://jriv01.github.io/week05/index.html)
 ##### Assignment for Thursday:
 
