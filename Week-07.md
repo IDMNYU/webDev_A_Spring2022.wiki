@@ -7,6 +7,7 @@ Pair programming net.art presentations
 * Ryan and Jun's NetArt Project - [link](https://rtd7506.github.io/w6/slideStart.html)
 * Semi and Janasia's NetArt Project -[NetArtPres](https://janasiasg.github.io/NetArt1.html)
 ##### Assignment for Thursday:
+* Vidur and Justine's NetArt PRoject - [The File Room](https://justineha.github.io/netartproject/mainpage.html)
 
 
 #### Class 13 - Thursday March 10
