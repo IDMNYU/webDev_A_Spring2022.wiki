@@ -5,6 +5,7 @@ Pair programming net.art presentations
 * Milo and Marisol's NetArt Project - [Website](https://marisolpark.github.io/mobiIeimage/index.html)
 * Justin and Kimberly's NetArt Project -[game :O](https://jriv01.github.io/week05/index.html)
 * Ryan and Jun's NetArt Project - [link](https://rtd7506.github.io/w6/slideStart.html)
+* Semi and Janasia's NetArt Project -[NetArtPres](https://janasiasg.github.io/NetArt1.html)
 ##### Assignment for Thursday:
 
 
