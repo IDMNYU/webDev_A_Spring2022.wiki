@@ -8,6 +8,7 @@ Pair programming net.art presentations
 * Semi and Janasia's NetArt Project -[NetArtPres](https://semsemihere.github.io/netArt/index.html)
 * Vidur and Justine's NetArt Project - [The File Room](https://justineha.github.io/netartproject/mainpage.html)
 * Dominique and Rosalyn's NetArt Project - [StarryNight](https://rosalynshen.github.io/Week5/)
+* Annie and Jamie's NetArt Project - [Image Atlas](https://anniewww.github.io/image-atlas/pages/index.html)
 
 ##### Assignment for Thursday:
 **Go to the library and check out a book** bring it to class with you on Thursday. 
