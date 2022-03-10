@@ -7,7 +7,7 @@ Pair programming net.art presentations
 * Ryan and Jun's NetArt Project - [link](https://rtd7506.github.io/w6/slideStart.html)
 * Semi and Janasia's NetArt Project -[NetArtPres](https://semsemihere.github.io/netArt/index.html)
 * Vidur and Justine's NetArt Project - [The File Room](https://justineha.github.io/netartproject/mainpage.html)
-* Dominique and Rosalyn's NetArt Project - [StarryNight](https://rosalynshen.github.io/Week5/)
+* Dominique and Rosalyn's NetArt Project - [StarryNight](https://the-true-blue.github.io/Project%20presentation/index.html)
 * Annie and Jamie's NetArt Project - [Image Atlas](https://anniewww.github.io/image-atlas/pages/index.html)
 
 ##### Assignment for Thursday:
