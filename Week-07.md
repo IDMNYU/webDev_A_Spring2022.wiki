@@ -24,4 +24,4 @@ Pair programming net.art presentations
 Create an interactive "poster" for your book. You should incorporate CSS animations in some way.
 
 *Janasia SullivanGray -[Poster](https://janasiasg.github.io/PosteronBook.html)
-
+*Justin - [My Brother's Secret](https://jriv01.github.io/week07/index.html)
