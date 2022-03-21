@@ -29,3 +29,4 @@ Create an interactive "poster" for your book. You should incorporate CSS animati
 * Ryan - [Don't Let The Pigeon Drive The Bus](https://rtd7506.github.io/w7/w7.html)
 * Vidur - [EGGHEAD - BO BURNHAM](https://vidurbahl2301.github.io/book_poster/poster.html)
 * milo - [Bicycle Day](https://earth2milo.github.io/bicycleday.html)
+* kim - [To Kill a Mockingbird](https://kimknguyen.github.io./Week6bookposter.html)
