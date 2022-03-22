@@ -23,7 +23,7 @@ Using an external style sheet - start styling your class site
 * [Janasia](https://janasiasg.github.io/semi's%20portrait.html) + [Semi](https://semsemihere.github.io/classwork/portrait.html)
 * [Justin](https://jriv01.github.io/week04/index.html) + [Kimberly](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-4/index.html)
 * [Vinny](https://marisolpark.github.io/portrait.html) + Marisol
-* [Dominique](https://rosalynshen.github.io/week4/) + [Rosalyn](https://the-true-blue.github.io/Week4.html)
+* [Dominique](https://rosalynshen.github.io/week4/) + [Rosalyn](https://the-true-blue.github.io/Weeks/Week4.html)
 * [Mandy](https://kimknguyen.github.io./Week4portrait.html) + [Kim](https://amandawilliams11.github.io/Portrait-week04/index.html)
 * [Ryan](https://js12378.github.io/Week4.html) + [Jun](https://rtd7506.github.io/w4/w4.html)
 * [Jamie](https://anniewww.github.io/week4.html) + [Annie](https://jl10135.github.io/portrait.html)
