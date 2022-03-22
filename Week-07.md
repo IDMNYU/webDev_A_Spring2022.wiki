@@ -30,3 +30,4 @@ Create an interactive "poster" for your book. You should incorporate CSS animati
 * Vidur - [EGGHEAD - BO BURNHAM](https://vidurbahl2301.github.io/book_poster/poster.html)
 * milo - [Bicycle Day](https://earth2milo.github.io/bicycleday.html)
 * kim - [To Kill a Mockingbird](https://kimknguyen.github.io./Week6bookposter.html)
+* Kimberly - [Diary of a Wimpy Kid Cabin Fever](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-7/index.html)
