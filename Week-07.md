@@ -33,7 +33,7 @@ Create an interactive "poster" for your book. You should incorporate CSS animati
 * Kimberly - [Diary of a Wimpy Kid Cabin Fever](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-7/index.html)
 * Annie - [Know My Name](https://anniewww.github.io/Interactive_poster/poster.html)
 * Justine - [Crying in H Mart](https://justineha.github.io/movieposterproject/mainpage.html)
-* Vinny - [Lemonade Mouth](https://vinnypirolli.github.io/movieposter.html) (hover over images)
+* Vinny - [Lemonade Mouth](https://vinnypirolli.github.io/movieposter.html) 
 * Marisol - [Spirit Fingers](https://marisolpark.github.io/poster/poster.html)
 * Dominique - [Sonic Comic](https://the-true-blue.github.io/Book%20Presentation/ComicStrip.html)
 * jamie - [a visit from the goon squad](https://jl10135.github.io/interactive-poster.html)
