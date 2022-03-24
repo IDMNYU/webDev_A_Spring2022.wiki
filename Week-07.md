@@ -34,3 +34,4 @@ Create an interactive "poster" for your book. You should incorporate CSS animati
 * Annie - [Know My Name](https://anniewww.github.io/Interactive_poster/poster.html)
 * Justine - [Crying in H Mart](https://justineha.github.io/movieposterproject/mainpage.html)
 * Vinny - [Lemonade Mouth](https://vinnypirolli.github.io/movieposter.html) (hover over images)
+* Marisol - [Spirit Fingers](https://marisolpark.github.io/poster/poster.html)
