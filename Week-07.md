@@ -37,3 +37,4 @@ Create an interactive "poster" for your book. You should incorporate CSS animati
 * Marisol - [Spirit Fingers](https://marisolpark.github.io/poster/poster.html)
 * Dominique - [Sonic Comic](https://the-true-blue.github.io/Book%20Presentation/ComicStrip.html)
 * jamie - [a visit from the goon squad](https://jl10135.github.io/interactive-poster.html)
+* Rosalyn - [The Best American Comics 2008](https://rosalynshen.github.io/week7/)
