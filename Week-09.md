@@ -17,4 +17,4 @@
 ##### The BUTTONS!
 
 #### Assignment for Tuesday
-Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below by the start of class. 
+Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here](https://github.com/IDMNYU/webDev_A_Spring2022/wiki/Week-10#mcluhan-response-sites) by the start of class. 
