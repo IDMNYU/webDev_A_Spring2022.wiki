@@ -40,3 +40,4 @@ Create an interactive "poster" for your book. You should incorporate CSS animati
 * Rosalyn - [The Best American Comics 2008](https://rosalynshen.github.io/week7/)
 * Jun - [Extra Lives](https://js12378.github.io/Week7.html)
 * Semi - [Sleep No More](https://semsemihere.github.io/book/index.html)
+* Mandt - [It's Kind of a Funny Story](https://amandawilliams11.github.io/Poster-week07/index.html)
