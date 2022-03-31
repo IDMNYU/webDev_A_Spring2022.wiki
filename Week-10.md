@@ -1,5 +1,5 @@
 #### Class 18 - Tuesday April 5
-* Discuss reading
+##### McLuhan response sites
 
 ##### Assignment for Thursday:
 
