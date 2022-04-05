@@ -21,3 +21,4 @@
 * Pair programming studio
   * pair 1
   * Kimberly & Justin
+  * Jun and Ryan
