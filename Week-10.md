@@ -18,3 +18,6 @@
 
 #### Class 19 - Thursday April 7
 * Intro to JQuery
+* Pair programming studio
+  * pair 1
+  * pair 2
