@@ -2,7 +2,7 @@
 * Discuss McLuhan response sites
 
 ##### The Medium is the Massage Response Sites:
-* Janasia SullivanGray - [Response](JanasiaSG.github.io/Response.html)
+* Janasia SullivanGray - [Response](https://janasiasg.github.io/Response.html)
 
 ##### Assignment for Thursday:
 
