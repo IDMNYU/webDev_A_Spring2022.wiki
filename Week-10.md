@@ -22,3 +22,4 @@
   * pair 1
   * Kimberly & Justin
   * Jun and Ryan
+  * Ivy and Marisol
