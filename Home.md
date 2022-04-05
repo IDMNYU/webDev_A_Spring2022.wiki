@@ -1,6 +1,4 @@
 💾 webDev Section A - Class participants:
-##### [full emoji list via the unicode consortium](https://unicode.org/emoji/charts/full-emoji-list.html)
-* Rebecca - 💿  [my Great repo / web site](http://rebleo.github.io)
 * Vidur - 🐐 [my website!](http://vidurbahl2301.github.io)
 * Ryan - 🐬 [the best site to ever exist](http://rtd7506.github.io)
 * Justine - 🧝‍♀️ [website !](https://justineha.github.io)
