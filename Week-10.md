@@ -20,4 +20,4 @@
 * Intro to JQuery
 * Pair programming studio
   * pair 1
-  * pair 2
+  * Kimberly & Justin
