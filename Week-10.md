@@ -6,6 +6,7 @@
 * Ryan Daly - [site](https://rtd7506.github.io/w9/w9.html)
 * Kimberly - [medium is the massage](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-10/index.html)
 * Marisol - [Response to "The Medium is the Massage"](https://marisolpark.github.io/responses/response3/response3.html)
+* Annie - [site](https://anniewww.github.io/medium.html)
 
 ##### Assignment for Thursday:
 
