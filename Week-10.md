@@ -3,6 +3,7 @@
 
 ##### The Medium is the Massage Response Sites:
 * Janasia SullivanGray - [Response](https://janasiasg.github.io/Response.html)
+* Ryan Daly - [site](https://rtd7506.github.io/w9/w9.html)
 
 ##### Assignment for Thursday:
 
