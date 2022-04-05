@@ -13,6 +13,8 @@
 * Jun - [site](https://js12378.github.io/Week9.html)
 
 ##### Assignment for Thursday:
+* if you haven't handed in a mcluhan native js response - do so.
+* Start looking at [JQuery](https://jquery.com/) and come to class prepared to work with yr partner
 
 #### Class 19 - Thursday April 7
 * Intro to JQuery
