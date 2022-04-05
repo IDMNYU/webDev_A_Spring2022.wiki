@@ -23,3 +23,5 @@
   * Kimberly & Justin
   * Jun and Ryan
   * Ivy and Marisol
+  * Kim and Mandy 
+
