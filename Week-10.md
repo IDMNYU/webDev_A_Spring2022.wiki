@@ -10,6 +10,7 @@
 * Kim - [response](https://kimknguyen.github.io./Week10TheMessage.html)
 * Rosalyn - [site](https://rosalynshen.github.io/week10/)
 * Justin - [site](https://jriv01.github.io/week10/index.html)
+* Jun - [site](https://js12378.github.io/Week9.html)
 
 ##### Assignment for Thursday:
 
