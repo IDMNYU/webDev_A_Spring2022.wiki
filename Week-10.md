@@ -8,6 +8,7 @@
 * Marisol - [Response to "The Medium is the Massage"](https://marisolpark.github.io/responses/response3/response3.html)
 * Annie - [site](https://anniewww.github.io/medium.html)
 * Kim - [response](https://kimknguyen.github.io./Week10TheMessage.html)
+* Rosalyn - [site](https://rosalynshen.github.io/week10/)
 
 ##### Assignment for Thursday:
 
