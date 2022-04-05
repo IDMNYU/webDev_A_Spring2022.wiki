@@ -9,6 +9,7 @@
 * Annie - [site](https://anniewww.github.io/medium.html)
 * Kim - [response](https://kimknguyen.github.io./Week10TheMessage.html)
 * Rosalyn - [site](https://rosalynshen.github.io/week10/)
+* Justin - [site](https://jriv01.github.io/week10/index.html)
 
 ##### Assignment for Thursday:
 
