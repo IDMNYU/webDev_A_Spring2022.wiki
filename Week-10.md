@@ -7,6 +7,7 @@
 * Kimberly - [medium is the massage](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-10/index.html)
 * Marisol - [Response to "The Medium is the Massage"](https://marisolpark.github.io/responses/response3/response3.html)
 * Annie - [site](https://anniewww.github.io/medium.html)
+* Kim - [response](https://kimknguyen.github.io./Week10TheMessage.html)
 
 ##### Assignment for Thursday:
 
