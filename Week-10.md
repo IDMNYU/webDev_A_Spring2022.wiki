@@ -13,6 +13,7 @@
 * Jun - [site](https://js12378.github.io/Week9.html)
 * milo - [site](https://earth2milo.github.io/message.html)
 * ivy - [site](https://vli417.github.io/TMIM.html)
+* vinny - [site](https://vinnypirolli.github.io/jsresponse/index.html)
 
 ##### Assignment for Thursday:
 * if you haven't handed in a mcluhan native js response - do so.
