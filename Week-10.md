@@ -11,6 +11,7 @@
 * Rosalyn - [site](https://rosalynshen.github.io/week10/)
 * Justin - [site](https://jriv01.github.io/week10/index.html)
 * Jun - [site](https://js12378.github.io/Week9.html)
+* milo - [site](https://earth2milo.github.io/message.html)
 
 ##### Assignment for Thursday:
 * if you haven't handed in a mcluhan native js response - do so.
