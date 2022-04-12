@@ -21,12 +21,5 @@
 * if you haven't handed in a mcluhan native js response - do so.
 * Start looking at [JQuery](https://jquery.com/) and come to class prepared to work with yr partner
 
-#### Class 19 - Thursday April 7
-* Intro to JQuery
-* Pair programming studio
-  * pair 1
-  * Kimberly & Justin
-  * Jun and Ryan
-  * Ivy and Marisol
-  * Kim and Mandy 
+
 
