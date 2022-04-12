@@ -8,6 +8,7 @@
   * Kim and Mandy 
   * Justine and Vidur
   * Janasia and Rosalyn
+  * Vinny and Milo
 
 ##### Assignment for Thursday:
 Create a (quick) project presentation and work on your projects
