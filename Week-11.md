@@ -7,6 +7,7 @@
   * Jun and Ryan
   * Ivy and Marisol
   * Kim and Mandy 
+  * Justine and Vidur
 
 ##### Assignment for Thursday:
 Create a (quick) project presentation and work on your projects
