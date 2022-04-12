@@ -9,7 +9,7 @@
   * Kim and Mandy 
 
 ##### Assignment for Thursday:
-Create a (quick) project presentation
+Create a (quick) project presentation and work on your projects
 
 
 #### Class 21 - Thursday April 14
