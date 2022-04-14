@@ -2,6 +2,7 @@
 * Intro to JQuery
 * [JQ pair programming project intro](https://github.com/IDMNYU/webDev_A_Spring2022/tree/main/week11)
 * Pair programming studio
+  * Dominique - [presentation](https://docs.google.com/presentation/d/1fBgYzDLA4YeicHlDVOKSAqz6JrzXTwvI4dzzbNjjGuE/edit?usp=sharing)
   * Kimberly & Justin
   * Jun and Ryan - [presentation](https://docs.google.com/presentation/d/15QaEmDNEGnVV7jw7wxJvKtfsveUlgw_YTmvjSea6arw/edit?usp=sharing)
   * Ivy and Marisol
