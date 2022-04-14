@@ -3,7 +3,7 @@
 * [JQ pair programming project intro](https://github.com/IDMNYU/webDev_A_Spring2022/tree/main/week11)
 * Pair programming studio
   * Dominique - [presentation](https://docs.google.com/presentation/d/1fBgYzDLA4YeicHlDVOKSAqz6JrzXTwvI4dzzbNjjGuE/edit?usp=sharing)
-  * Kimberly & Justin
+  * Kimberly & Justin - [presentation](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-11/index.html)
   * Jun and Ryan - [presentation](https://docs.google.com/presentation/d/15QaEmDNEGnVV7jw7wxJvKtfsveUlgw_YTmvjSea6arw/edit?usp=sharing)
   * Ivy and Marisol
   * Kim and Mandy - [presentation](https://docs.google.com/presentation/d/1n6alxVNTj-F-WJNxd0-VLa5vmJ2IJpqP18M3lrk6cAk/edit?usp=sharing)
