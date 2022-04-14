@@ -6,7 +6,7 @@
   * Kimberly & Justin
   * Jun and Ryan - [presentation](https://docs.google.com/presentation/d/15QaEmDNEGnVV7jw7wxJvKtfsveUlgw_YTmvjSea6arw/edit?usp=sharing)
   * Ivy and Marisol
-  * Kim and Mandy 
+  * Kim and Mandy - [presentation](https://docs.google.com/presentation/d/1n6alxVNTj-F-WJNxd0-VLa5vmJ2IJpqP18M3lrk6cAk/edit?usp=sharing)
   * Justine and Vidur
   * Janasia and Rosalyn
   * Vinny and Milo
