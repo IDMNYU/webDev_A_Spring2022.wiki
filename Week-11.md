@@ -10,7 +10,7 @@
   * Justine and Vidur
   * Janasia and Rosalyn
   * Vinny and Milo
-
+  * Annie and Jamie - [presentation](https://docs.google.com/presentation/d/1sV_Po90dx-BSVs9CvlaoIcLGSMhS7s0Vt3USdT4b9W8/edit?usp=sharing)
 ##### Assignment for Thursday:
 Create a (quick) project presentation and work on your projects
 
