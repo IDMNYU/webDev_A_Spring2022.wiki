@@ -15,7 +15,7 @@
 * milo - [site](https://earth2milo.github.io/message.html)
 * ivy - [site](https://vli417.github.io/TMIM.html)
 * vinny - [site](https://vinnypirolli.github.io/jsresponse/index.html)
-* justine - [response](https://justineha.github.io/MIMresponse/response.html)
+* justine - [response](https://justineha.github.io/webdevsp2022/MIMresponse/response.html)
 
 ##### Assignment for Thursday:
 * if you haven't handed in a mcluhan native js response - do so.
