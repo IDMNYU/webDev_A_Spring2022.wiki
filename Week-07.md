@@ -6,7 +6,7 @@ Pair programming net.art presentations
 * Justin and Kimberly's NetArt Project -[game :O](https://jriv01.github.io/week05/index.html)
 * Ryan and Jun's NetArt Project - [link](https://rtd7506.github.io/w6/slideStart.html)
 * Semi and Janasia's NetArt Project -[NetArtPres](https://semsemihere.github.io/netArt/index.html)
-* Vidur and Justine's NetArt Project - [The File Room](https://justineha.github.io/netartproject/mainpage.html)
+* Vidur and Justine's NetArt Project - [The File Room](https://justineha.github.io/webdevsp2022/netartproject/mainpage.html)
 * Dominique and Rosalyn's NetArt Project - [StarryNight](https://the-true-blue.github.io/Project%20presentation/index.html)
 * Annie and Jamie's NetArt Project - [Image Atlas](https://anniewww.github.io/image-atlas/pages/page-1.html)
 
@@ -32,7 +32,7 @@ Create an interactive "poster" for your book. You should incorporate CSS animati
 * kim - [To Kill a Mockingbird](https://kimknguyen.github.io./Week6bookposter.html)
 * Kimberly - [Diary of a Wimpy Kid Cabin Fever](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-7/index.html)
 * Annie - [Know My Name](https://anniewww.github.io/Interactive_poster/poster.html)
-* Justine - [Crying in H Mart](https://justineha.github.io/movieposterproject/mainpage.html)
+* Justine - [Crying in H Mart](https://justineha.github.io/webdevsp2022/movieposterproject/mainpage.html)
 * Vinny - [Lemonade Mouth](https://vinnypirolli.github.io/movieposter.html) 
 * Marisol - [Spirit Fingers](https://marisolpark.github.io/poster/poster.html)
 * Dominique - [Sonic Comic](https://the-true-blue.github.io/Book%20Presentation/ComicStrip.html)
