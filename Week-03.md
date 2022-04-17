@@ -21,7 +21,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [Kimberly](https://kimberlysinchi.github.io/NYU_IDM_Web_Development/Week_3/index.html)
 * [Janasia Sullivan Gray](https://janasiasg.github.io/Janasia's%20Creative%20Response%20to%20_Ways%20of%20Seeing_.html)
 * [Semi](https://semsemihere.github.io./hw2/hw2_home.html)
-* [Justine](https://justineha.github.io/readingresponse2.html)
+* [Justine](https://justineha.github.io/webdevsp2022/reading%20responses/readingresponse2.html)
 * [Ivy](https://vli417.github.io/read3.html)
 * [Justin](https://jriv01.github.io/week03/week03.html)
 * [Annie](https://anniewww.github.io/week1.html)
