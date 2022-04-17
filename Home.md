@@ -1,7 +1,7 @@
 💾 webDev Section A - Class participants:
 * Vidur - 🐐 [my website!](http://vidurbahl2301.github.io)
 * Ryan - 🐬 [the best site to ever exist](http://rtd7506.github.io)
-* Justine - 🧝‍♀️ [website !](https://justineha.github.io)
+* Justine - 🧝‍♀️ [website !](https://justineha.github.io/webdevsp2022/)
 * Semi - 🤓 [website](https://semsemihere.github.io/)
 * Ivy - 😛 [website :)](https://vli417.github.io/)
 * Kim - 💫 [website](https://kimknguyen.github.io)
