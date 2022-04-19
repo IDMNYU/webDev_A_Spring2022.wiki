@@ -1,4 +1,5 @@
 #### Class 24 - Tuesday April 26
+The following schedule is going to change! rl 4/19
 * final project user testing
 
 
