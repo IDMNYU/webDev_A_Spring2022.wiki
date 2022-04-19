@@ -7,6 +7,7 @@ jq pair programing critique!
 * [Ryan and Jun](https://rtd7506.github.io/w11.2/w11.html)
 * [Janasia & Semi & Rosalyn](https://rosalynshen.github.io/week11/)
 * [Ivy and Marisol](https://marisolpark.github.io/who-dYouRather/)
+* [Vinny and Milo](https://earth2milo.github.io/jQueryBubble/)
 
 ##### Assignment for Thursday:
 Create a brief presentation (in html + CSS) final project pitch. Including:
