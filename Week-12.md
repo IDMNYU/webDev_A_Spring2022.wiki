@@ -4,6 +4,7 @@ jq pair programing critique!
 
 ##### Pair programming projects:
 * [Dominique](https://the-true-blue.github.io/)
+* [Ryan and Jun](https://rtd7506.github.io/w11.2/w11.html)
 
 ##### Assignment for Thursday:
 Create a brief presentation (in html + CSS) final project pitch. Including:
