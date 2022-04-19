@@ -10,6 +10,7 @@ jq pair programing critique!
 * [Vinny and Milo](https://earth2milo.github.io/jQueryBubble/)
 * [Justine and Vidur](https://justineha.github.io/webdevsp2022/JqueryPairProgramming/pairprogramming.html)
 * [Justin and Kimberly](https://kimberlysinchi.github.io/NYU-Web-Dev/Week-12/index.html)
+* [Kim and Mandy](https://kimknguyen.github.io./Week11JQueryProject.html)
 
 ##### Assignment for Thursday:
 Create a brief presentation (in html + CSS) final project pitch. Including:
