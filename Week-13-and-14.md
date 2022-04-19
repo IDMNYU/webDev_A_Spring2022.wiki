@@ -6,17 +6,16 @@ The following schedule is going to change! rl 4/19
 ##### Assignment for Thursday:
 
 #### Class 25 - Thursday April 28
-* final project code studio (class optional)
+* final project user testing
+
 
 ***
 
 
 #### Class 26 - Tuesday May 3
-* final project presentations
+* final project code studio (class optional)
 
-
-##### Assignment for Thursday:
 
 #### Class 27 - Thursday May 5
-* final project presentations
+* final project presentations + critique
 
