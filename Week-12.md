@@ -3,6 +3,8 @@ jq pair programing critique!
 
 
 ##### Pair programming projects:
+* [Dominique](https://the-true-blue.github.io/)
+
 ##### Assignment for Thursday:
 Create a brief presentation (in html + CSS) final project pitch. Including:
   * Site / App Concept
