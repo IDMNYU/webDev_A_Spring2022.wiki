@@ -20,7 +20,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
   * Design strategy
   * Specific tool kit you plan to use and specific functions y'all plan to utilize
   * Post a link to your slidedeck [here]
-[Janasia Sullivan Gray](https://www.canva.com/design/DAE93hXKLkg/Ei3wriwbXxIuSVJbDInDTQ/view?utm_content=DAE93hXKLkg&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+*[Janasia Sullivan Gray](https://www.canva.com/design/DAE93hXKLkg/Ei3wriwbXxIuSVJbDInDTQ/view?utm_content=DAE93hXKLkg&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
