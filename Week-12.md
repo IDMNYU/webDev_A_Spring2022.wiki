@@ -23,6 +23,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
 * [Kim Nguyen](https://kimknguyen.github.io./Week12FinalSlide.html)
 * [Janasia Sullivan Gray](https://www.canva.com/design/DAE93hXKLkg/Ei3wriwbXxIuSVJbDInDTQ/view?utm_content=DAE93hXKLkg&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 * [Ryan](https://docs.google.com/presentation/d/1OAdcOvpYHLsTitKcLlBS4Auzp2i6JLfEI7zJIkHTzU8/edit?usp=sharing)
+* [Milo](https://www.canva.com/design/DAE-dA7K5RU/izxXUqefMc3eJ6fikIwmxA/view?utm_content=DAE-dA7K5RU&utm_campaign=designshare&utm_medium=link&utm_source=publishpresent)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
