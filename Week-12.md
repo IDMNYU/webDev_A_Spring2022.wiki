@@ -21,9 +21,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
   * Specific tool kit you plan to use and specific functions y'all plan to utilize
   * Post a link to your slidedeck [here]
 * [Kim Nguyen](https://kimknguyen.github.io./Week12FinalSlide.html)
-* [Janasia Sullivan Gray](https://www.canva.com/design/DAE93hXKLkg/Ei3wriwbXxIuSVJbDInDTQ/view?
-utm_content=DAE93hXKLkg&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
-* [Ryan](https://docs.google.com/presentation/d/1OAdcOvpYHLsTitKcLlBS4Auzp2i6JLfEI7zJIkHTzU8/edit?usp=sharing)
+* [Janasia Sullivan Gray](https://www.canva.com/design/DAE93hXKLkg/Ei3wriwbXxIuSVJbDInDTQ/view?utm_content=DAE93hXKLkg&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
