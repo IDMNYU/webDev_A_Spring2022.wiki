@@ -5,7 +5,7 @@
   * Dominique - [presentation](https://docs.google.com/presentation/d/1fBgYzDLA4YeicHlDVOKSAqz6JrzXTwvI4dzzbNjjGuE/edit?usp=sharing)
   * Kimberly & Justin - [presentation](https://kimberlysinchi.github.io/NYU-IDM-Web-Development/Week-11/index.html)
   * Jun and Ryan - [presentation](https://docs.google.com/presentation/d/15QaEmDNEGnVV7jw7wxJvKtfsveUlgw_YTmvjSea6arw/edit?usp=sharing)
-  * Ivy and Marisol
+  * Ivy and Marisol - [slides](https://docs.google.com/presentation/d/1hBDtbpHz-tiWsysDECQxojLE3VC5StaWVgihsxr2sN0/edit?usp=sharing)
   * Kim and Mandy - [presentation](https://docs.google.com/presentation/d/1n6alxVNTj-F-WJNxd0-VLa5vmJ2IJpqP18M3lrk6cAk/edit?usp=sharing)
   * Justine and Vidur - [presentation](https://docs.google.com/presentation/d/1w3mSfT1_2VXslGVMBRQhQnhFNJPtxDo7LttndsezkVw/edit?usp=sharing)
   * Semi & Janasia & Rosalyn - [presentaition](https://docs.google.com/presentation/d/1mfgnGdLR1Lge68JDz-QfuUh53jAGRDUcGIm-P1f-kSY/edit?usp=sharing)
