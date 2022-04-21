@@ -25,6 +25,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
 * [Ryan](https://docs.google.com/presentation/d/1OAdcOvpYHLsTitKcLlBS4Auzp2i6JLfEI7zJIkHTzU8/edit?usp=sharing)
 * [Milo](https://www.canva.com/design/DAE-dA7K5RU/izxXUqefMc3eJ6fikIwmxA/view?utm_content=DAE-dA7K5RU&utm_campaign=designshare&utm_medium=link&utm_source=publishpresent)
 * [ivy](https://docs.google.com/presentation/d/1H0O1F7YB-Sl3RdLkcxkHQCRvbrxBUK_4Th61IIChyFI/edit?usp=sharing)
+* [Kimberly](https://docs.google.com/presentation/d/1TtutT_9LO1ri9cZJskv4bKm3gN_WVYX88sylh--ThvQ/edit?usp=sharing)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
