@@ -29,6 +29,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
 * [Marisol](https://docs.google.com/presentation/d/1stOEFq8BXuC4eQkuPhP6y7dqcvSp-Gxa5ZkedWl-sTI/edit#slide=id.g1254ee77e10_0_19)
 * [Dominique](https://docs.google.com/presentation/d/1N86mZXcY3lAqNmeXa_kIKwgxE4mIq3GIBs4kZB7flxU/edit?usp=sharing)
 * [Justine](https://www.figma.com/file/J36IWf9HWCMnIHlZxSEDfp/Intro-to-Web-Dev-SP-2022%3A-Final-Project-Planning?node-id=10%3A2)
+* [Rosalyn](https://docs.google.com/presentation/d/1Ok7ozHq9lsWRUN0Hxb_EVD2u1yx4az8_/edit?usp=sharing&ouid=103768229445210427397&rtpof=true&sd=true)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
