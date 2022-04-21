@@ -32,6 +32,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
 * [Rosalyn](https://docs.google.com/presentation/d/1Ok7ozHq9lsWRUN0Hxb_EVD2u1yx4az8_/edit?usp=sharing&ouid=103768229445210427397&rtpof=true&sd=true)
 * [Annie](https://docs.google.com/presentation/d/1OU4KL0bvOecJtG0lKgDTXAHzu_2eMcKhMtHwl-998Yo/edit?usp=sharing)
 * [Vinny](https://docs.google.com/presentation/d/184wZyGTfSgBbIHCgL2Nw2-sb599Ju39V1or6YZWA0Y4/edit?usp=sharing)
+* [Semi](https://docs.google.com/presentation/d/1shGZR2uqhZUNkin7phmUvBzRoSFlInOoBj7AJwKmozQ/edit?usp=sharing)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
