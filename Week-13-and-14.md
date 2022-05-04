@@ -18,5 +18,6 @@
 #### Class 27 - Thursday May 5
 * final project presentations + critique
 * [ivy](https://vli417.github.io/artistsite/index.html)
+* [vidur](https://vidurbahl2301.github.io/final_project/finalindex.html)
 
 
