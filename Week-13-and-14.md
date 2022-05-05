@@ -27,4 +27,5 @@
 * [Rosalyn](https://rosalynshen.github.io/final/)
 * [Mandy](https://amandawilliams11.github.io/Final%20Project/index.html)
 * [Annie](https://anniewww.github.io/mii.html)
+* [Jun](https://js12378.github.io/Final.html)
 
