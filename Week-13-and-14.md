@@ -28,5 +28,4 @@
 * [Mandy](https://amandawilliams11.github.io/Final%20Project/index.html)
 * [Annie](https://anniewww.github.io/mii.html)
 * [Jun](https://js12378.github.io/Final.html)
-* [Ryan](https://rtd7506.github.io/3js_test/index.html)
-
+* [jamie](https://jl10135.github.io/final-proj/index.html)
