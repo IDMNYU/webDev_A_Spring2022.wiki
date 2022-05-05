@@ -23,5 +23,5 @@
 * [Janasia Sullivan Gray](https://janasiasg.github.io/MaleHeroes.html)
 * [kim](https://kimknguyen.github.io./FinalProject.html)
 * [justine](https://justineha.github.io/webdevsp2022/finalproject/final.html)
-
+* [vinny](https://vinnypirolli.github.io/finalproj/)
 
