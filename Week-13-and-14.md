@@ -21,5 +21,6 @@
 * [vidur](https://vidurbahl2301.github.io/final_project/finalindex.html)
 * [milo](https://earth2milo.github.io/FREEdge/)
 * [Janasia Sullivan Gray](https://janasiasg.github.io/MaleHeroes.html)
+* [kim](https://kimknguyen.github.io./FinalProject.html)
 
 
