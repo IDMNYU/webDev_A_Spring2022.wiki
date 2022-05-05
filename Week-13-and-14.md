@@ -25,4 +25,5 @@
 * [justine](https://justineha.github.io/webdevsp2022/finalproject/final.html)
 * [vinny](https://vinnypirolli.github.io/finalproj/)
 * [Rosalyn](https://rosalynshen.github.io/final/)
+* [Mandy](https://amandawilliams11.github.io/Final%20Project/index.html)
 
