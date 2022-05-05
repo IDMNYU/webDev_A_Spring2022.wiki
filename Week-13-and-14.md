@@ -24,5 +24,4 @@
 * [kim](https://kimknguyen.github.io./FinalProject.html)
 * [justine](https://justineha.github.io/webdevsp2022/finalproject/final.html)
 * [vinny](https://vinnypirolli.github.io/finalproj/)
-* [mandy](https://amandawilliams11.github.io/Final%20Project/index.html)
 
