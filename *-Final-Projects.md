@@ -6,4 +6,4 @@ Please add a link to your final final project by Monday May 9th by 11:59pm
 * [kim](https://kimknguyen.github.io./FinalProject.html)
 * Ryan - [The Lighthouse](https://rtd7506.github.io/3js_test/index.html)
 * [Rosalyn](https://rosalynshen.github.io/final/)
-[Marisol](https://marisolpark.github.io/final/final.html)
+* [Marisol](https://marisolpark.github.io/final/final.html)
