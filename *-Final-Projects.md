@@ -9,4 +9,4 @@ Please add a link to your final final project by Monday May 9th by 11:59pm
 * [Marisol](https://marisolpark.github.io/final/final.html)
 * [Vinny](https://vinnypirolli.github.io/finalproj/)
 * Jun - [A Completely Normal Game of Sudoku](https://js12378.github.io/Final.html)
-* [Justine] (https://justineha.github.io/webdevsp2022/finalproject/final.html)
+* [Justine](https://justineha.github.io/webdevsp2022/finalproject/final.html)
