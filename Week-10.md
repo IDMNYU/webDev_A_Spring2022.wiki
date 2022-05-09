@@ -16,6 +16,7 @@
 * ivy - [site](https://vli417.github.io/TMIM.html)
 * vinny - [site](https://vinnypirolli.github.io/jsresponse/index.html)
 * justine - [response](https://justineha.github.io/webdevsp2022/MIMresponse/response.html)
+* Mandy - [site](https://amandawilliams11.github.io/Medium-week10/index.html)
 
 ##### Assignment for Thursday:
 * if you haven't handed in a mcluhan native js response - do so.
