@@ -33,6 +33,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
 * [Annie](https://docs.google.com/presentation/d/1OU4KL0bvOecJtG0lKgDTXAHzu_2eMcKhMtHwl-998Yo/edit?usp=sharing)
 * [Vinny](https://docs.google.com/presentation/d/184wZyGTfSgBbIHCgL2Nw2-sb599Ju39V1or6YZWA0Y4/edit?usp=sharing)
 * [Semi](https://docs.google.com/presentation/d/1shGZR2uqhZUNkin7phmUvBzRoSFlInOoBj7AJwKmozQ/edit?usp=sharing)
+* [Mandy](https://amandawilliams11.github.io/Pitch-week12/index.html)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
