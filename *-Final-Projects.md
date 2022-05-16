@@ -13,3 +13,4 @@ Please add a link to your final final project by Monday May 9th by 11:59pm
 * [Annie](https://anniewww.github.io/Final_mii/mii_f.html)
 * Dominique - [An Epic Sonic Comic](https://the-true-blue.github.io/Final%20Project/FinalProject.html)
 * [Mandy](https://amandawilliams11.github.io/Final%20Project/index.html)
+* [jamie](https://jl10135.github.io/final-proj/index.html)
